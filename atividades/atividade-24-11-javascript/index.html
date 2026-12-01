@@ -59,7 +59,7 @@
         let enviar = document.getElementById("botao_enviar"); 
         
         enviar.addEventListener("click", function(e) {
-            if (senhaUsuario.value == senhaTeste.value) {
+            if (senhaUsuario.value === senhaTeste.value) {
                 console.log("As duas senhas são iguais!");
                 aviso.innerHTML = "As senhas coincidem.";
             } else {
