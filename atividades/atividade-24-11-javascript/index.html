@@ -49,6 +49,7 @@
     </fieldset>
 
     <button id="botao_aumentar_fonte">Aumentar fonte</button>
+    <button id="botao_diminuir_fonte">Diminuir fonte</button>
     
     <button id="botao_trocar_cor">Trocar cor de fundo</button>
     <script>
@@ -70,12 +71,25 @@
         // SEÇÃO DO FORM
 
 
-        // SEÇÃO DE AUMENTAR FONTE
+        // SEÇÃO DE AUMENTAR E DIMINUIR FONTE
+
+        // Aumentar fonte
         let aumentarFonte = document.getElementById("botao_aumentar_fonte");
-        aumentarFonte.addEventListener("click", function (e) {
-            document.body.style.fontSize += "1rem";
+        const body = document.querySelector("body");
+
+        let tamanhoFonte = 1; // 1 é o padrão
+        aumentarFonte.addEventListener("click", function(e) {
+            tamanhoFonte += 0.2;
+            body.style.fontSize = tamanhoFonte + "rem";
         })
-        // SEÇÃO DE AUMENTAR FONTE
+
+        // Diminuir fonte
+        let diminuirFonte = document.getElementById("botao_diminuir_fonte");
+        diminuirFonte.addEventListener("click", function(e) {
+            tamanhoFonte -= 0.2;
+            body.style.fontSize = tamanhoFonte + "rem";
+        })
+        // SEÇÃO DE AUMENTAR E DIMINUIR FONTE
 
 
         // SEÇÃO DE TROCAR COR DO FUNDO
