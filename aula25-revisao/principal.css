@@ -30,4 +30,17 @@ main {
     max-width: 70rem;
     padding: 2rem;
     background-color: #f2f2f2;
+    padding-bottom: 1rem;
+}
+
+section {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+section div {
+    background-color: white;
+    padding: 1rem;
+    flex-grow: 0; /* obedece a largura disponível para o card */
 }
