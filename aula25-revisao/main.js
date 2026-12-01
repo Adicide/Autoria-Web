@@ -18,6 +18,6 @@ window.addEventListener("mousemove", eventoMouseMove);
 
 const input = document.querySelector("#email");
 function eventoKeyDown(e) {
-    console.log("evento onkeydown: " + e.key)
+    console.log("evento onkeydown: " + e.key);
 }
-input.addEventListener("keydown", eventoKeyDown)
+input.addEventListener("keydown", eventoKeyDown);
