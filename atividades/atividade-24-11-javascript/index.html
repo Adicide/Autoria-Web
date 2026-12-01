@@ -50,6 +50,7 @@
 
     <button id="botao_aumentar_fonte">Aumentar fonte</button>
     
+    <button id="botao_trocar_cor">Trocar cor de fundo</button>
     <script>
         // SEÇÃO DO FORM
         let senhaUsuario = document.getElementById("senha_usuario");
@@ -78,15 +79,16 @@
 
 
         // SEÇÃO DE TROCAR COR DO FUNDO
-        let trocarCor = document.getElementById("");
+        let trocarCor = document.getElementById("botao_trocar_cor");
+        trocarCor.addEventListener("click", function(e) {
+            // Esses 3 são autoexplicativos (RGB)
+            let r = Math.floor(Math.random() * 256); // Tem que ser 256 em todos os 3 pra incluir o 255
+            let g = Math.floor(Math.random() * 256); // Tem que ser 256 em todos os 3 pra incluir o 255
+            let b = Math.floor(Math.random() * 256); // Tem que ser 256 em todos os 3 pra incluir o 255
 
-        // Esses 3 são autoexplicativos (RGB)
-        let r = Math.floor(Math.random() * 256); // Tem que ser 256 em todos os 3 pra incluir o 255
-        let g = Math.floor(Math.random() * 256); // Tem que ser 256 em todos os 3 pra incluir o 255
-        let b = Math.floor(Math.random() * 256); // Tem que ser 256 em todos os 3 pra incluir o 255
-
-        const cores = [r, g, b];
-        document.body.style.backgroundColor = `rgb(${cores[0]}, ${cores[1]}, ${cores[2]})`;
+            const cores = [r, g, b];
+            document.body.style.backgroundColor = `rgb(${cores[0]}, ${cores[1]}, ${cores[2]})`;
+        }) 
         // SEÇÃO DE TROCAR COR DO FUNDO 
     </script>
 </body>
