@@ -47,6 +47,8 @@
         <button id="botao_enviar">Enviar</button>
         <span id="aviso"></span>
     </fieldset>
+
+    <button id="botao_aumentar_fonte">Aumentar fonte</button>
     
     <script>
         let senhaUsuario = document.getElementById("senha_usuario");
@@ -62,6 +64,11 @@
                 let aviso = document.getElementById("aviso")
                 aviso.innerHTML = "As senhas não coincidem."
             }
+        })
+
+        let aumentarFonte = document.getElementById("botao_aumentar_fonte");
+        aumentarFonte.addEventListener("click", function (e) {
+            body.style.fontSize += "1rem"
         })
     </script>
 </body>
