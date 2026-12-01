@@ -5,13 +5,29 @@
 
 body {
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    min-height: 100vh;
 }
 
 header, footer { /* vírgula */
     background-color: rgb(14, 71, 195);
     padding: 2rem;
+    text-align: center;
 }
 
 header a {
     color: white;
+}
+
+nav ol {
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    gap: 1rem;
+}
+
+main {
+    margin: 2rem auto;
+    max-width: 70rem;
+    padding: 2rem;
+    background-color: #f2f2f2;
 }
