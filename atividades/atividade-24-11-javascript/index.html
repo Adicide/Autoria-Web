@@ -54,9 +54,10 @@
     <button id="botao_trocar_cor">Trocar cor de fundo</button>
     <script>
         // SEÇÃO DO FORM
-        let senhaUsuario = document.getElementById("senha_usuario");
-        let senhaTeste = document.getElementById("senha_teste");
-        let enviar = document.getElementById("botao_enviar"); 
+        const enviar = document.getElementById("botao_enviar"); 
+        const aviso = document.getElementById("aviso");
+        const senhaUsuario = document.getElementById("senha_usuario");
+        const senhaTeste = document.getElementById("senha_teste");
         
         enviar.addEventListener("click", function(e) {
             if (senhaUsuario.value === senhaTeste.value) {
@@ -64,17 +65,16 @@
                 aviso.innerHTML = "As senhas coincidem.";
             } else {
                 console.log("ATENÇÃO: as senhas não são iguais.");
-                let aviso = document.getElementById("aviso");
                 aviso.innerHTML = "As senhas não coincidem.";
             }
         })
-        // SEÇÃO DO FORM
+        // -----------------------------------------------------------
 
 
         // SEÇÃO DE AUMENTAR E DIMINUIR FONTE
 
         // Aumentar fonte
-        let aumentarFonte = document.getElementById("botao_aumentar_fonte");
+        const aumentarFonte = document.getElementById("botao_aumentar_fonte");
         const body = document.querySelector("body");
 
         let tamanhoFonte = 1; // 1 é o padrão
@@ -82,28 +82,31 @@
             tamanhoFonte += 0.2;
             body.style.fontSize = tamanhoFonte + "rem";
         })
+        // Aumentar fonte
 
         // Diminuir fonte
-        let diminuirFonte = document.getElementById("botao_diminuir_fonte");
+        const diminuirFonte = document.getElementById("botao_diminuir_fonte");
         diminuirFonte.addEventListener("click", function(e) {
             tamanhoFonte -= 0.2;
             body.style.fontSize = tamanhoFonte + "rem";
         })
-        // SEÇÃO DE AUMENTAR E DIMINUIR FONTE
+        // Diminuir fonte
+
+        // -------------------------------------------------------------------
 
 
         // SEÇÃO DE TROCAR COR DO FUNDO
-        let trocarCor = document.getElementById("botao_trocar_cor");
+        const trocarCor = document.getElementById("botao_trocar_cor");
         trocarCor.addEventListener("click", function(e) {
+            
             // Esses 3 são autoexplicativos (RGB)
-            let r = Math.floor(Math.random() * 256); // Tem que ser 256 em todos os 3 pra incluir o 255
-            let g = Math.floor(Math.random() * 256); // Tem que ser 256 em todos os 3 pra incluir o 255
-            let b = Math.floor(Math.random() * 256); // Tem que ser 256 em todos os 3 pra incluir o 255
+            const r = Math.floor(Math.random() * 256); // Tem que ser 256 em todos os 3 pra incluir o 255
+            const g = Math.floor(Math.random() * 256); // Tem que ser 256 em todos os 3 pra incluir o 255
+            const b = Math.floor(Math.random() * 256); // Tem que ser 256 em todos os 3 pra incluir o 255
 
-            const cores = [r, g, b];
-            document.body.style.backgroundColor = `rgb(${cores[0]}, ${cores[1]}, ${cores[2]})`;
+            document.body.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
         }) 
-        // SEÇÃO DE TROCAR COR DO FUNDO 
+        // ----------------------------------------------------------------------------------------------
     </script>
 </body>
 </html>
