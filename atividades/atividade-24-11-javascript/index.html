@@ -51,6 +51,7 @@
     <button id="botao_aumentar_fonte">Aumentar fonte</button>
     
     <script>
+        // SEÇÃO DO FORM
         let senhaUsuario = document.getElementById("senha_usuario");
         let senhaTeste = document.getElementById("senha_teste");
         let enviar = document.getElementById("botao_enviar"); 
@@ -66,10 +67,13 @@
             }
         })
 
+        // SEÇÃO DE AUMENTAR FONTE
         let aumentarFonte = document.getElementById("botao_aumentar_fonte");
         aumentarFonte.addEventListener("click", function (e) {
             body.style.fontSize += "1rem"
         })
+
+        // SEÇÃO DE TROCAR COR DO FUNDO
     </script>
 </body>
 </html>
