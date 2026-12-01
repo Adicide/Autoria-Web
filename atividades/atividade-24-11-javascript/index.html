@@ -53,9 +53,9 @@
     <script>
         let senhaUsuario = document.getElementById("senha_usuario");
         let senhaTeste = document.getElementById("senha_teste");
-        let botaoEnviar = document.getElementById("botao_enviar"); 
+        let enviar = document.getElementById("botao_enviar"); 
         
-        botaoEnviar.addEventListener("click", function(e) {
+        enviar.addEventListener("click", function(e) {
             if (senhaUsuario.value == senhaTeste.value) {
                 console.log("As duas senhas são iguais!")
                 aviso.innerHTML = "As senhas coincidem."
