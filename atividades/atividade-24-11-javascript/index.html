@@ -70,8 +70,8 @@
     </fieldset>
     
     <section> <!-- Não coloquei section no fieldset pq ele meio que já é uma seção por si mesmo -->
-        <button id="botao_aumentar_fonte" class="botoes_fileira">Aumentar fonte</button>
-        <button id="botao_diminuir_fonte" class="botoes_fileira">Diminuir fonte</button>
+        <button id="botao_aumentar_texto" class="botoes_fileira">Aumentar texto</button>
+        <button id="botao_diminuir_texto" class="botoes_fileira">Diminuir texto</button>
         <button id="botao_trocar_cor" class="botoes_fileira">Trocar cor de fundo</button>
     </section>
 
@@ -97,19 +97,19 @@
         // SEÇÃO DE AUMENTAR E DIMINUIR FONTE
 
         // Aumentar fonte
-        const aumentarFonte = document.getElementById("botao_aumentar_fonte");
+        const aumentarTexto = document.getElementById("botao_aumentar_texto");
         const body = document.querySelector("body");
 
         let tamanhoFonte = 1; // 1 é o padrão
-        aumentarFonte.addEventListener("click", function(e) {
+        aumentarTexto.addEventListener("click", function(e) {
             tamanhoFonte += 0.2;
             body.style.fontSize = tamanhoFonte + "rem";
         })
         // Aumentar fonte
 
         // Diminuir fonte
-        const diminuirFonte = document.getElementById("botao_diminuir_fonte");
-        diminuirFonte.addEventListener("click", function(e) {
+        const diminuirTexto = document.getElementById("botao_diminuir_texto");
+        diminuirTexto.addEventListener("click", function(e) {
             tamanhoFonte -= 0.2;
             body.style.fontSize = tamanhoFonte + "rem";
         })
