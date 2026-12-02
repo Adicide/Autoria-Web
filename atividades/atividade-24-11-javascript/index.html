@@ -29,8 +29,13 @@
             margin: 1rem;
         }
         
-        button {
+        #botao_enviar {
             width: 3.5rem;
+            margin-left: 1rem;
+        }
+
+        .botoes_fileira { 
+            width: 4.5rem;
         }
     </style>
 </head>
@@ -47,11 +52,13 @@
         <button id="botao_enviar">Enviar</button>
         <span id="aviso"></span>
     </fieldset>
-
-    <button id="botao_aumentar_fonte">Aumentar fonte</button>
-    <button id="botao_diminuir_fonte">Diminuir fonte</button>
     
-    <button id="botao_trocar_cor">Trocar cor de fundo</button>
+    <section> <!-- Não coloquei section no fieldset pq ele meio que já é uma seção por si mesmo -->
+        <button id="botao_aumentar_fonte" class="botoes_fileira">Aumentar fonte</button>
+        <button id="botao_diminuir_fonte" class="botoes_fileira">Diminuir fonte</button>
+        <button id="botao_trocar_cor" class="botoes_fileira">Trocar cor de fundo</button>
+    </section>
+
     <script>
         // SEÇÃO DO FORM
         const enviar = document.getElementById("botao_enviar"); 
