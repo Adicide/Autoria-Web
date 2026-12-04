@@ -66,7 +66,7 @@
         </label>
             
         <button id="botao_enviar">Enviar</button>
-        <span id="aviso"></span>
+        <span id="aviso"></span> <!-- Esse span tá vazio pq o JS vai colocar um aviso quando o programa verificar as senhas!!! Veja o <script> -->
     </fieldset>
     
     <section> <!-- Não coloquei section no fieldset pq ele meio que já é uma seção por si mesmo -->
@@ -85,10 +85,10 @@
         enviar.addEventListener("click", function(e) {
             if (senhaUsuario.value === senhaTeste.value) {
                 console.log("As duas senhas são iguais!");
-                aviso.innerHTML = "As senhas coincidem.";
+                aviso.innerHTML = "As senhas coincidem."; // Tá aqui o que falei no cometário do span!!!
             } else {
                 console.log("ATENÇÃO: as senhas não são iguais.");
-                aviso.innerHTML = "As senhas não coincidem.";
+                aviso.innerHTML = "As senhas não coincidem."; // Tá aqui o que falei no cometário do span!!!
             }
         })
         // -----------------------------------------------------------
