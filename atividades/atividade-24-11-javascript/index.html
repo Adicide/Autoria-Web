@@ -104,6 +104,7 @@
         aumentarTexto.addEventListener("click", function(e) {
             tamanhoFonte += 0.2;
             body.style.fontSize = tamanhoFonte + "rem";
+            console.log("O tamanho do texto da página foi aumentado.");
         })
         // Aumentar fonte
 
@@ -112,6 +113,7 @@
         diminuirTexto.addEventListener("click", function(e) {
             tamanhoFonte -= 0.2;
             body.style.fontSize = tamanhoFonte + "rem";
+            console.log("O tamanho do texto da página foi diminuido.");
         })
         // Diminuir fonte
 
@@ -128,6 +130,7 @@
             const b = Math.floor(Math.random() * 256); // Tem que ser 256 em todos os 3 pra incluir o 255
 
             body.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
+            console.log("A cor da página foi alterada.");
         }) 
         // ----------------------------------------------------------------------------------------------
     </script>
